@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="DIME's Farming process, seven disciplined steps from land preparation to nationwide delivery: soil testing, planting, crop care, harvest, quality control, packaging, and logistics." />
+  <meta name="theme-color" content="#166534" />
+  <title>Our Farming Process | DIME's Farming</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: { extend: { colors: { greenbrand: '#15803d', deepgreen: '#14532d', midgreen: '#22c55e', softgreen: '#dcfce7', mint: '#f0fdf4' }, fontFamily: { sans: ['Bricolage Grotesque', 'ui-sans-serif', 'system-ui'] }, boxShadow: { glow: '0 20px 60px rgba(21,128,61,.22)' } } }
+    };
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body class="text-slate-800 dark:bg-slate-950 dark:text-slate-100 transition-colors duration-300">
+  <div id="loader" class="loader">
+    <div class="text-center text-white">
+      <div class="spinner mx-auto mb-4"></div>
+      <p class="tracking-[0.3em] uppercase text-sm">DIME's Farming</p>
+    </div>
+  </div>
+
+  <header class="fixed top-0 left-0 right-0 z-50 border-b border-white/10 bg-white/85 dark:bg-slate-950/85 backdrop-blur-xl transition-all">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <a href="index.html" class="flex items-center gap-3">
+          <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-midgreen to-deepgreen flex items-center justify-center text-white font-bold shadow-glow">D</div>
+          <div>
+            <p class="font-semibold leading-tight">DIME's Farming</p>
+            <p class="text-xs text-slate-500 dark:text-slate-400">Abuakwa, Ashanti Region</p>
+          </div>
+        </a>
+        <nav class="hidden lg:flex items-center gap-7 text-sm font-medium">
+          <a href="index.html" class="hover:text-midgreen transition">Home</a>
+          <a href="about.html" class="hover:text-midgreen transition">About</a>
+          <a href="crops.html" class="hover:text-midgreen transition">Crops</a>
+          <a href="process.html" class="hover:text-midgreen transition">Process</a>
+          <a href="delivery.html" class="hover:text-midgreen transition">Delivery</a>
+          <a href="blog.html" class="hover:text-midgreen transition">Insights</a>
+          <a href="contact.html" class="hover:text-midgreen transition">Contact</a>
+        </nav>
+        <div class="flex items-center gap-3">
+          <button id="darkBtn" onclick="toggleDarkMode()" class="w-11 h-11 rounded-xl border border-slate-200 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 transition" aria-label="Toggle dark mode">☼</button>
+          <a href="contact.html" class="hidden sm:inline-flex px-5 py-3 rounded-xl bg-deepgreen text-white hover:bg-midgreen transition shadow-glow">Get In Touch</a>
+          <button id="menuBtn" class="lg:hidden w-11 h-11 rounded-xl border border-slate-200 dark:border-slate-700" aria-label="Open menu">☰</button>
+        </div>
+      </div>
+      <div id="mobileMenu" class="hidden lg:hidden pb-4 mobile-nav">
+        <div class="grid grid-cols-2 gap-2 text-sm font-medium">
+          <a href="index.html" class="py-3 rounded-xl bg-slate-100 dark:bg-slate-800">Home</a>
+          <a href="about.html" class="py-3 rounded-xl bg-slate-100 dark:bg-slate-800">About</a>
+          <a href="crops.html" class="py-3 rounded-xl bg-slate-100 dark:bg-slate-800">Crops</a>
+          <a href="process.html" class="py-3 rounded-xl bg-slate-100 dark:bg-slate-800">Process</a>
+          <a href="delivery.html" class="py-3 rounded-xl bg-slate-100 dark:bg-slate-800">Delivery</a>
+          <a href="blog.html" class="py-3 rounded-xl bg-slate-100 dark:bg-slate-800">Insights</a>
+          <a href="contact.html" class="py-3 rounded-xl bg-slate-100 dark:bg-slate-800 col-span-2">Contact</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="pt-20">
+    <section class="page-banner text-white py-24">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <span class="text-midgreen font-semibold uppercase tracking-[0.2em] text-xs">Our Farming Process</span>
+        <h1 class="mt-3 text-4xl md:text-5xl font-semibold section-title">From land preparation to nationwide delivery</h1>
+        <p class="mt-4 text-lg text-white/85 max-w-2xl">Seven disciplined steps guide every crop we grow, so quality is built in from the first plough to the final bag.</p>
+      </div>
+    </section>
+
+    <section class="py-20 bg-mint dark:bg-slate-950">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="process-card p-8 rounded-2xl fade-up border border-green-200/70 dark:border-slate-600">
+          <div class="color-bar mb-4"></div>
+          <p class="font-semibold text-midgreen dark:text-green-400 mb-2">Step 1</p>
+          <h2 class="text-xl font-bold text-black dark:text-white">Land Preparation</h2>
+          <p class="text-slate-900 dark:text-slate-100 mt-3 leading-7 font-bold">We begin every cycle with soil testing to understand nutrient levels and pH. Fields are cleared, ploughed, and beds prepared so seeds meet firm, well-aerated soil with good drainage.</p>
+        </div>
+        <div class="process-card p-8 rounded-2xl fade-up border border-green-200/70 dark:border-slate-600">
+          <div class="color-bar mb-4"></div>
+          <p class="font-semibold text-midgreen dark:text-green-400 mb-2">Step 2</p>
+          <h2 class="text-xl font-semibold">Planting</h2>
+          <p class="text-slate-800 dark:text-slate-200 mt-3 leading-7">Quality-assured seed is placed at the correct depth and spacing for each crop, using calibrated planters for uniform germination, strong stands, and easier weeding.</p>
+        </div>
+        <div class="process-card p-8 rounded-2xl fade-up border border-green-200/70 dark:border-slate-600">
+          <div class="color-bar mb-4"></div>
+          <p class="font-semibold text-midgreen dark:text-green-400 mb-2">Step 3</p>
+          <h2 class="text-xl font-semibold">Crop Care</h2>
+          <p class="text-slate-800 dark:text-slate-200 mt-3 leading-7">Irrigation, weeding, and fertilizer are timed to each crop's growth stages. We scout fields regularly to manage pests and diseases with the least chemical input possible.</p>
+        </div>
+        <div class="process-card p-8 rounded-2xl fade-up border border-green-200/70 dark:border-slate-600">
+          <div class="color-bar mb-4"></div>
+          <p class="font-semibold text-midgreen dark:text-green-400 mb-2">Step 4</p>
+          <h2 class="text-xl font-semibold">Harvest</h2>
+          <p class="text-slate-800 dark:text-slate-200 mt-3 leading-7">Crops are harvested at peak maturity, maize at the right grain moisture, groundnuts lifted when pods are full, to protect both yield and eating quality.</p>
+        </div>
+        <div class="process-card p-8 rounded-2xl fade-up border border-green-200/70 dark:border-slate-600">
+          <div class="color-bar mb-4"></div>
+          <p class="font-semibold text-midgreen dark:text-green-400 mb-2">Step 5</p>
+          <h2 class="text-xl font-semibold">Quality Control</h2>
+          <p class="text-slate-800 dark:text-slate-200 mt-3 leading-7">Every batch is sorted, moisture-checked, and inspected. Foreign matter is removed so only clean, consistent produce leaves the farm, verified against the standard we promise.</p>
+        </div>
+        <div class="process-card p-8 rounded-2xl fade-up border border-green-200/70 dark:border-slate-600">
+          <div class="color-bar mb-4"></div>
+          <p class="font-semibold text-midgreen dark:text-green-400 mb-2">Step 6</p>
+          <h2 class="text-xl font-semibold">Packaging</h2>
+          <p class="text-slate-800 dark:text-slate-200 mt-3 leading-7">Produce is packed in clean, food-safe bags and containers, weighed accurately, and labeled, ready for retail shelves or wholesale bulk delivery.</p>
+        </div>
+        <div class="process-card p-8 rounded-2xl fade-up border border-green-200/70 dark:border-slate-600 md:col-span-2 lg:col-span-3">
+          <div class="color-bar mb-4"></div>
+          <p class="font-semibold text-midgreen dark:text-green-400 mb-2">Step 7</p>
+          <h2 class="text-xl font-semibold">Delivery</h2>
+          <p class="text-slate-800 dark:text-slate-200 mt-3 leading-7">Our logistics team coordinates transport across all 16 regions of Ghana, with priority service for Kumasi, Accra, and surrounding districts. We confirm quantities, agree delivery dates, and keep buyers updated until the goods arrive.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-20 bg-white dark:bg-slate-950">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="fade-up grid lg:grid-cols-2 gap-10 items-center">
+          <div>
+            <span class="text-midgreen font-semibold uppercase tracking-[0.2em] text-xs">Quality Assurance</span>
+            <h2 class="mt-3 text-4xl md:text-5xl font-semibold section-title">Traceable, tested, trustworthy</h2>
+            <p class="mt-5 text-lg text-slate-600 dark:text-slate-300 leading-8">Because we manage every step ourselves, from seed to store, we can trace any batch back to the field it came from and the season it was grown in. That accountability is why wholesalers and institutions keep coming back.</p>
+            <ul class="mt-6 grid gap-3 text-slate-600 dark:text-slate-300">
+              <li class="flex gap-3"><span class="text-midgreen font-bold">✓</span> Moisture-checked grain at safe storage levels</li>
+              <li class="flex gap-3"><span class="text-midgreen font-bold">✓</span> Clean, sorted, and accurately weighed bags</li>
+              <li class="flex gap-3"><span class="text-midgreen font-bold">✓</span> Agreed quantities, agreed dates, delivered nationwide</li>
+            </ul>
+          </div>
+          <div class="rounded-[2rem] overflow-hidden shadow-2xl border border-slate-200 dark:border-slate-800 fade-up">
+            <img src="assets/images/rice.jpg" alt="Managed rice paddies during crop care" class="w-full h-[420px] object-cover" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-slate-950 text-white py-14 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-4 gap-8">
+      <div>
+        <a href="index.html" class="flex items-center gap-3 mb-4">
+          <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-midgreen to-white text-deepgreen flex items-center justify-center font-bold">D</div>
+          <div>
+            <p class="font-semibold">DIME's Farming</p>
+            <p class="text-xs text-white/60">Quality. Sustainability. Excellence.</p>
+          </div>
+        </a>
+        <p class="text-sm text-white/70">Premium agricultural enterprise delivering fresh produce nationwide from Abuakwa, Ashanti Region.</p>
+      </div>
+      <div>
+        <h3 class="font-semibold mb-4">Quick Links</h3>
+        <div class="grid gap-2 text-sm text-white/70">
+          <a href="about.html" class="hover:text-white transition">About</a>
+          <a href="crops.html" class="hover:text-white transition">Crops</a>
+          <a href="process.html" class="hover:text-white transition">Process</a>
+          <a href="blog.html" class="hover:text-white transition">Insights</a>
+        </div>
+      </div>
+      <div>
+        <h3 class="font-semibold mb-4">Contact</h3>
+        <p class="text-sm text-white/70">0542801117</p>
+        <p class="text-sm text-white/70">agyeiopokudavid2020@gmail.com</p>
+        <p class="text-sm text-white/70">Abuakwa, Atwima Nwabiagya District, Ashanti Region, Ghana</p>
+      </div>
+      <div>
+        <h3 class="font-semibold mb-4">Delivery & Trust</h3>
+        <p class="text-sm text-white/70">Bulk orders, wholesale distribution, timely delivery, and long-term partnerships.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="floating">
+    <a href="tel:0542801117" class="pulse w-14 h-14 rounded-full bg-white text-deepgreen shadow-2xl flex items-center justify-center">📞</a>
+    <a href="mailto:agyeiopokudavid2020@gmail.com" class="w-14 h-14 rounded-full bg-green-600 text-white shadow-2xl flex items-center justify-center">✉️</a>
+    <a href="https://wa.me/233542801117" target="_blank" rel="noopener" class="w-14 h-14 rounded-full bg-green-500 text-white shadow-2xl flex items-center justify-center">💬</a>
+  </div>
+</body>
+</html>
