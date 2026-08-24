@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="DIME's Farming insights, articles on climate-smart agriculture in Ghana, crop management for maize and soybean farmers, and the future of Ghanaian food security." />
+  <meta name="theme-color" content="#166534" />
+  <title>Insights & News | DIME's Farming</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: { extend: { colors: { greenbrand: '#15803d', deepgreen: '#14532d', midgreen: '#22c55e', softgreen: '#dcfce7', mint: '#f0fdf4' }, fontFamily: { sans: ['Bricolage Grotesque', 'ui-sans-serif', 'system-ui'] }, boxShadow: { glow: '0 20px 60px rgba(21,128,61,.22)' } } }
+    };
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body class="text-slate-800 dark:bg-slate-950 dark:text-slate-100 transition-colors duration-300">
+  <div id="loader" class="loader">
+    <div class="text-center text-white">
+      <div class="spinner mx-auto mb-4"></div>
+      <p class="tracking-[0.3em] uppercase text-sm">DIME's Farming</p>
+    </div>
+  </div>
+
+  <header class="fixed top-0 left-0 right-0 z-50 border-b border-white/10 bg-white/85 dark:bg-slate-950/85 backdrop-blur-xl transition-all">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <a href="index.html" class="flex items-center gap-3">
+          <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-midgreen to-deepgreen flex items-center justify-center text-white font-bold shadow-glow">D</div>
+          <div>
+            <p class="font-semibold leading-tight">DIME's Farming</p>
+            <p class="text-xs text-slate-500 dark:text-slate-400">Abuakwa, Ashanti Region</p>
+          </div>
+        </a>
+        <nav class="hidden lg:flex items-center gap-7 text-sm font-medium">
+          <a href="index.html" class="hover:text-midgreen transition">Home</a>
+          <a href="about.html" class="hover:text-midgreen transition">About</a>
+          <a href="crops.html" class="hover:text-midgreen transition">Crops</a>
+          <a href="process.html" class="hover:text-midgreen transition">Process</a>
+          <a href="delivery.html" class="hover:text-midgreen transition">Delivery</a>
+          <a href="blog.html" class="hover:text-midgreen transition">Insights</a>
+          <a href="contact.html" class="hover:text-midgreen transition">Contact</a>
+        </nav>
+        <div class="flex items-center gap-3">
+          <button id="darkBtn" onclick="toggleDarkMode()" class="w-11 h-11 rounded-xl border border-slate-200 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 transition" aria-label="Toggle dark mode">☼</button>
+          <a href="contact.html" class="hidden sm:inline-flex px-5 py-3 rounded-xl bg-deepgreen text-white hover:bg-midgreen transition shadow-glow">Get In Touch</a>
+          <button id="menuBtn" class="lg:hidden w-11 h-11 rounded-xl border border-slate-200 dark:border-slate-700" aria-label="Open menu">☰</button>
+        </div>
+      </div>
+      <div id="mobileMenu" class="hidden lg:hidden pb-4 mobile-nav">
+        <div class="grid grid-cols-2 gap-2 text-sm font-medium">
+          <a href="index.html" class="py-3 rounded-xl bg-slate-100 dark:bg-slate-800">Home</a>
+          <a href="about.html" class="py-3 rounded-xl bg-slate-100 dark:bg-slate-800">About</a>
+          <a href="crops.html" class="py-3 rounded-xl bg-slate-100 dark:bg-slate-800">Crops</a>
+          <a href="process.html" class="py-3 rounded-xl bg-slate-100 dark:bg-slate-800">Process</a>
+          <a href="delivery.html" class="py-3 rounded-xl bg-slate-100 dark:bg-slate-800">Delivery</a>
+          <a href="blog.html" class="py-3 rounded-xl bg-slate-100 dark:bg-slate-800">Insights</a>
+          <a href="contact.html" class="py-3 rounded-xl bg-slate-100 dark:bg-slate-800 col-span-2">Contact</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="pt-20">
+    <section class="page-banner text-white py-24">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <span class="text-midgreen font-semibold uppercase tracking-[0.2em] text-xs">News & Agricultural Insights</span>
+        <h1 class="mt-3 text-4xl md:text-5xl font-semibold section-title">Farming education and seasonal updates</h1>
+        <p class="mt-4 text-lg text-white/85 max-w-2xl">Practical knowledge from our fields, shared with farmers, buyers, and friends of Ghanaian agriculture.</p>
+      </div>
+    </section>
+
+    <section class="py-20 bg-mint dark:bg-slate-900">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 grid gap-10">
+
+        <article id="climate" class="fade-up bg-white dark:bg-slate-800 rounded-[1.75rem] overflow-hidden card-hover border border-green-200/70 dark:border-slate-700">
+          <img src="assets/images/blog-climate.jpg" class="w-full h-72 object-cover" alt="Climate-smart farming in Ghana" loading="lazy">
+          <div class="p-8 md:p-10">
+            <p class="text-xs font-semibold text-midgreen uppercase tracking-wider">Agronomy • March 2025 • David Agyei Opoku</p>
+            <h2 class="mt-3 text-3xl font-semibold section-title">Climate-Smart Agriculture: Staying Productive Through Ghana's Changing Seasons</h2>
+            <div class="mt-6 text-slate-600 dark:text-slate-300 leading-8 space-y-4">
+              <p>Ghana's rainfall is becoming harder to predict. In the Ashanti Region, farmers increasingly face shorter rainy seasons, longer dry spells, and more intense storms when the rains finally arrive. For a farm like ours, the answer is not to hope for better weather, it is to farm in a way that works with the climate we have. We plant drought-tolerant maize varieties that hold their yield through dry spells at flowering, and we time planting to soil moisture rather than the calendar. Mulching and minimum tillage keep moisture in the soil longer, and our rainwater-harvesting ponds let us irrigate vegetables through dry weeks between rains. Soil testing has been one of the cheapest and most powerful changes we have made. By applying fertilizer only where and when it is needed, we cut input costs, reduce runoff, and grow healthier crops. Rotating maize with soybeans adds nitrogen back to the soil naturally, so our land keeps feeding itself. Climate-smart farming is not a one season project. Every year we try something new, a cover crop, a compost mix, a different spacing and keep what works. The result is steadier harvests and a farm that is more resilient, season after season.</p>
+            </div>
+          </div>
+        </article>
+
+        <article id="management" class="fade-up bg-white dark:bg-slate-800 rounded-[1.75rem] overflow-hidden card-hover border border-green-200/70 dark:border-slate-700">
+          <img src="assets/images/blog-crop.jpg" class="w-full h-72 object-cover" alt="Crop management, maize and soybean tips" loading="lazy">
+          <div class="p-8 md:p-10">
+            <p class="text-xs font-semibold text-midgreen uppercase tracking-wider">Field Notes • June 2025 • DIME's Farming Team</p>
+            <h2 class="mt-3 text-3xl font-semibold section-title">Crop Management Tips for Maize and Soybean Farmers</h2>
+            <div class="mt-6 text-slate-600 dark:text-slate-300 leading-8 space-y-4">
+              <p>Smallholders grow most of Ghana's maize and soybeans, and small differences in management decide big differences in yield. Here are the practices that work on our own fields.</p>
+              <p><strong class="text-slate-800 dark:text-slate-100">Planting.</strong> Sow maize as soon as the rains are established, at roughly 75 cm between rows and 40 cm within the row, about 53,000 plants per hectare. For soybeans, wait until the rains have stabilized, plant at 50 cm spacing, and inoculate seed with rhizobia bacteria to boost nitrogen fixation.</p>
+              <p><strong class="text-slate-800 dark:text-slate-100">Fertilizer timing.</strong> Apply the first round of nitrogen at knee height (four to six weeks after emergence), when maize demands it most. Split applications beat one heavy dose: the crop uses it, and less is lost to rain.</p>
+              <p><strong class="text-slate-800 dark:text-slate-100">Pest scouting.</strong> Walk your fields weekly. For fall armyworm, check the whorl of young maize plants and treat early with recommended products; late treatment rarely pays. Weed twice for soybeans, weeds that compete in the first six weeks cost the most.</p>
+              <p><strong class="text-slate-800 dark:text-slate-100">Post-harvest.</strong> Dry maize to 13–14% moisture before storage, clean out broken grains, and store in hermetic bags to keep weevils out. Grain that leaves the farm clean and dry earns more and keeps buyers coming back.</p>
+              <p>Our agronomy team is happy to advise buyers and fellow farmers, call or WhatsApp us anytime.</p>
+            </div>
+          </div>
+        </article>
+
+        <article id="food-security" class="fade-up bg-white dark:bg-slate-800 rounded-[1.75rem] overflow-hidden card-hover border border-green-200/70 dark:border-slate-700">
+          <img src="assets/images/blog-food.jpg" class="w-full h-72 object-cover" alt="Food security and agricultural innovation" loading="lazy">
+          <div class="p-8 md:p-10">
+            <p class="text-xs font-semibold text-midgreen uppercase tracking-wider">Perspective • September 2025 • DIME's Farming Team</p>
+            <h2 class="mt-3 text-3xl font-semibold section-title">Food Security & Innovation: The Future of Ghanaian Agriculture</h2>
+            <div class="mt-6 text-slate-600 dark:text-slate-300 leading-8 space-y-4">
+              <p>Ghana produces enough food on paper, yet too much is lost between the farm and the fork. Post-harvest losses for some crops reach 20–30%, eaten by pests, mold, and poor storage. Closing that gap is one of the fastest ways to improve national food security without planting a single extra acre.</p>
+              <p>That is why innovation matters as much as rain. Hermetic storage bags, moisture meters, better drying floors, and mechanized harvesting all move the same food into people's hands with less waste. Digital tools now link farmers directly to buyers, shortening supply chains and giving producers a fairer share of the price.</p>
+              <p>At DIME's Farming, we invest in exactly these things: reliable logistics, quality-controlled handling, and honest, long-term relationships with the institutions, retailers, and NGOs that buy from us. Consistent supply is the quiet engine of food security, buyers can only plan when producers deliver on time, every time.</p>
+              <p>The future of Ghanaian agriculture is bright, and it will be built by farmers who modernize, cooperate, and keep their promises. We are proud to be part of that future, and we welcome partners who want to grow with us.</p>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="py-16 bg-white dark:bg-slate-950">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="fade-up rounded-[2rem] bg-deepgreen text-white p-10 text-center">
+          <h2 class="text-3xl font-semibold section-title">Subscribe for seasonal updates</h2>
+          <p class="mt-3 text-white/85">Get planting calendars, price updates, and farm news by email or WhatsApp.</p>
+          <a href="contact.html" class="inline-block mt-6 px-6 py-3 rounded-xl bg-white text-deepgreen font-semibold hover:scale-[1.02] transition">Subscribe for Updates</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-slate-950 text-white py-14 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-4 gap-8">
+      <div>
+        <a href="index.html" class="flex items-center gap-3 mb-4">
+          <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-midgreen to-white text-deepgreen flex items-center justify-center font-bold">D</div>
+          <div>
+            <p class="font-semibold">DIME's Farming</p>
+            <p class="text-xs text-white/60">Quality. Sustainability. Excellence.</p>
+          </div>
+        </a>
+        <p class="text-sm text-white/70">Premium agricultural enterprise delivering fresh produce nationwide from Abuakwa, Ashanti Region.</p>
+      </div>
+      <div>
+        <h3 class="font-semibold mb-4">Quick Links</h3>
+        <div class="grid gap-2 text-sm text-white/70">
+          <a href="about.html" class="hover:text-white transition">About</a>
+          <a href="crops.html" class="hover:text-white transition">Crops</a>
+          <a href="process.html" class="hover:text-white transition">Process</a>
+          <a href="blog.html" class="hover:text-white transition">Insights</a>
+        </div>
+      </div>
+      <div>
+        <h3 class="font-semibold mb-4">Contact</h3>
+        <p class="text-sm text-white/70">0542801117</p>
+        <p class="text-sm text-white/70">agyeiopokudavid2020@gmail.com</p>
+        <p class="text-sm text-white/70">Abuakwa, Atwima Nwabiagya District, Ashanti Region, Ghana</p>
+      </div>
+      <div>
+        <h3 class="font-semibold mb-4">Delivery & Trust</h3>
+        <p class="text-sm text-white/70">Bulk orders, wholesale distribution, timely delivery, and long-term partnerships.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="floating">
+    <a href="tel:0542801117" class="pulse w-14 h-14 rounded-full bg-white text-deepgreen shadow-2xl flex items-center justify-center">📞</a>
+    <a href="mailto:agyeiopokudavid2020@gmail.com" class="w-14 h-14 rounded-full bg-green-600 text-white shadow-2xl flex items-center justify-center">✉️</a>
+    <a href="https://wa.me/233542801117" target="_blank" rel="noopener" class="w-14 h-14 rounded-full bg-green-500 text-white shadow-2xl flex items-center justify-center">💬</a>
+  </div>
+</body>
+</html>

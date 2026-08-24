@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="About DIME's Farming, a family agricultural enterprise in Abuakwa, Atwima Nwabiagya District, Ashanti Region, Ghana. Our story, mission, values, and operations." />
+  <meta name="theme-color" content="#166534" />
+  <title>About Us | DIME's Farming</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: { extend: { colors: { greenbrand: '#15803d', deepgreen: '#14532d', midgreen: '#22c55e', softgreen: '#dcfce7', mint: '#f0fdf4' }, fontFamily: { sans: ['Bricolage Grotesque', 'ui-sans-serif', 'system-ui'] }, boxShadow: { glow: '0 20px 60px rgba(21,128,61,.22)' } } }
+    };
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body class="text-slate-800 dark:bg-slate-950 dark:text-slate-100 transition-colors duration-300">
+  <div id="loader" class="loader">
+    <div class="text-center text-white">
+      <div class="spinner mx-auto mb-4"></div>
+      <p class="tracking-[0.3em] uppercase text-sm">DIME's Farming</p>
+    </div>
+  </div>
+
+  <header class="fixed top-0 left-0 right-0 z-50 border-b border-white/10 bg-white/85 dark:bg-slate-950/85 backdrop-blur-xl transition-all">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <a href="index.html" class="flex items-center gap-3">
+          <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-midgreen to-deepgreen flex items-center justify-center text-white font-bold shadow-glow">D</div>
+          <div>
+            <p class="font-semibold leading-tight">DIME's Farming</p>
+            <p class="text-xs text-slate-500 dark:text-slate-400">Abuakwa, Ashanti Region</p>
+          </div>
+        </a>
+        <nav class="hidden lg:flex items-center gap-7 text-sm font-medium">
+          <a href="index.html" class="hover:text-midgreen transition">Home</a>
+          <a href="about.html" class="hover:text-midgreen transition">About</a>
+          <a href="crops.html" class="hover:text-midgreen transition">Crops</a>
+          <a href="process.html" class="hover:text-midgreen transition">Process</a>
+          <a href="delivery.html" class="hover:text-midgreen transition">Delivery</a>
+          <a href="blog.html" class="hover:text-midgreen transition">Insights</a>
+          <a href="contact.html" class="hover:text-midgreen transition">Contact</a>
+        </nav>
+        <div class="flex items-center gap-3">
+          <button id="darkBtn" onclick="toggleDarkMode()" class="w-11 h-11 rounded-xl border border-slate-200 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 transition" aria-label="Toggle dark mode">☼</button>
+          <a href="contact.html" class="hidden sm:inline-flex px-5 py-3 rounded-xl bg-deepgreen text-white hover:bg-midgreen transition shadow-glow">Get In Touch</a>
+          <button id="menuBtn" class="lg:hidden w-11 h-11 rounded-xl border border-slate-200 dark:border-slate-700" aria-label="Open menu">☰</button>
+        </div>
+      </div>
+      <div id="mobileMenu" class="hidden lg:hidden pb-4 mobile-nav">
+        <div class="grid grid-cols-2 gap-2 text-sm font-medium">
+          <a href="index.html" class="py-3 rounded-xl bg-slate-100 dark:bg-slate-800">Home</a>
+          <a href="about.html" class="py-3 rounded-xl bg-slate-100 dark:bg-slate-800">About</a>
+          <a href="crops.html" class="py-3 rounded-xl bg-slate-100 dark:bg-slate-800">Crops</a>
+          <a href="process.html" class="py-3 rounded-xl bg-slate-100 dark:bg-slate-800">Process</a>
+          <a href="delivery.html" class="py-3 rounded-xl bg-slate-100 dark:bg-slate-800">Delivery</a>
+          <a href="blog.html" class="py-3 rounded-xl bg-slate-100 dark:bg-slate-800">Insights</a>
+          <a href="contact.html" class="py-3 rounded-xl bg-slate-100 dark:bg-slate-800 col-span-2">Contact</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="pt-20">
+    <section class="page-banner text-white py-24">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <span class="text-midgreen font-semibold uppercase tracking-[0.2em] text-xs">About Us</span>
+        <h1 class="mt-3 text-4xl md:text-5xl font-semibold section-title">A family farm growing with Ghana</h1>
+        <p class="mt-4 text-lg text-white/85 max-w-2xl">Our story, our values, and the people behind the produce.</p>
+      </div>
+    </section>
+
+    <section class="py-20 bg-white dark:bg-slate-950">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-2 gap-12 items-center">
+          <div class="fade-up">
+            <span class="text-midgreen font-semibold uppercase tracking-[0.2em] text-xs">Our Story</span>
+            <h2 class="mt-3 text-4xl md:text-5xl font-semibold section-title">From a small Abuakwa plot to a trusted national supplier</h2>
+            <p class="mt-6 text-lg text-slate-600 dark:text-slate-300 leading-8">DIME's Farming began over a decade ago as a modest family farm in Abuakwa, in the Atwima Nwabiagya District of the Ashanti Region. What started with a single maize field grew through hard work, reinvestment, and a simple promise: grow good food, honestly.</p>
+            <p class="mt-4 text-lg text-slate-600 dark:text-slate-300 leading-8">Today we cultivate 120 hectares across maize, soybeans, groundnuts, rice, and vegetables, harvesting more than 3,500 tons a year for households, wholesalers, retailers, institutions, and partners in every region of Ghana. We are led by David Agyei Opoku, whose hands-on agronomy experience still guides every planting season.</p>
+            <p class="mt-4 text-lg text-slate-600 dark:text-slate-300 leading-8">Our location in the fertile Ashanti hinterland, close to Kumasi, one of West Africa's largest food markets, lets us move fresh produce from field to buyer quickly and affordably.</p>
+          </div>
+          <div class="grid sm:grid-cols-2 gap-5 fade-up">
+            <div class="rounded-[1.75rem] bg-mint dark:bg-slate-800 p-6 card-hover border border-green-200/70 dark:border-slate-700">
+              <div class="w-12 h-12 rounded-2xl bg-softgreen flex items-center justify-center text-2xl mb-4">🎯</div>
+              <h3 class="font-semibold text-xl mb-2">Our Mission</h3>
+              <p class="text-slate-600 dark:text-slate-300">To produce and distribute high-quality crops sustainably, supporting food security, fair trade, and livelihoods across Ghana.</p>
+            </div>
+            <div class="rounded-[1.75rem] bg-mint dark:bg-slate-800 p-6 card-hover border border-green-200/70 dark:border-slate-700">
+              <div class="w-12 h-12 rounded-2xl bg-softgreen flex items-center justify-center text-2xl mb-4">🔭</div>
+              <h3 class="font-semibold text-xl mb-2">Our Vision</h3>
+              <p class="text-slate-600 dark:text-slate-300">To become one of Ghana's most trusted and innovative agricultural enterprises, known for quality at every step of the value chain.</p>
+            </div>
+            <div class="rounded-[1.75rem] bg-mint dark:bg-slate-800 p-6 card-hover border border-green-200/70 dark:border-slate-700">
+              <div class="w-12 h-12 rounded-2xl bg-softgreen flex items-center justify-center text-2xl mb-4">🤝</div>
+              <h3 class="font-semibold text-xl mb-2">Our Partners</h3>
+              <p class="text-slate-600 dark:text-slate-300">Buyers, distributors, restaurants, institutions, NGOs, and agribusiness collaborators we grow with year after year.</p>
+            </div>
+            <div class="rounded-[1.75rem] bg-mint dark:bg-slate-800 p-6 card-hover border border-green-200/70 dark:border-slate-700">
+              <div class="w-12 h-12 rounded-2xl bg-softgreen flex items-center justify-center text-2xl mb-4">🌍</div>
+              <h3 class="font-semibold text-xl mb-2">Our Footprint</h3>
+              <p class="text-slate-600 dark:text-slate-300">120 hectares in Ashanti, serving customers in all 16 regions of Ghana with nationwide delivery.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-20 bg-mint dark:bg-slate-900">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="fade-up text-center max-w-3xl mx-auto mb-12">
+          <span class="text-midgreen font-semibold uppercase tracking-[0.2em] text-xs">What We Stand For</span>
+          <h2 class="mt-3 text-4xl md:text-5xl font-semibold section-title">Our values, practised daily</h2>
+        </div>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div class="bg-white dark:bg-slate-800 rounded-[1.75rem] p-6 card-hover fade-up">
+            <div class="w-12 h-12 rounded-2xl bg-softgreen flex items-center justify-center text-2xl mb-4">⭐</div>
+            <h3 class="font-semibold text-xl mb-2">Quality</h3>
+            <p class="text-slate-600 dark:text-slate-300">Every bag is sorted, moisture-checked, and inspected before it leaves the farm. No shortcuts.</p>
+          </div>
+          <div class="bg-white dark:bg-slate-800 rounded-[1.75rem] p-6 card-hover fade-up">
+            <div class="w-12 h-12 rounded-2xl bg-softgreen flex items-center justify-center text-2xl mb-4">🤲</div>
+            <h3 class="font-semibold text-xl mb-2">Integrity</h3>
+            <p class="text-slate-600 dark:text-slate-300">Honest weights, honest grading, and pricing agreed in the open, our word is our bond.</p>
+          </div>
+          <div class="bg-white dark:bg-slate-800 rounded-[1.75rem] p-6 card-hover fade-up">
+            <div class="w-12 h-12 rounded-2xl bg-softgreen flex items-center justify-center text-2xl mb-4">🌿</div>
+            <h3 class="font-semibold text-xl mb-2">Sustainability</h3>
+            <p class="text-slate-600 dark:text-slate-300">Crop rotation, soil testing, and careful input use protect our land for the next generation.</p>
+          </div>
+          <div class="bg-white dark:bg-slate-800 rounded-[1.75rem] p-6 card-hover fade-up">
+            <div class="w-12 h-12 rounded-2xl bg-softgreen flex items-center justify-center text-2xl mb-4">💡</div>
+            <h3 class="font-semibold text-xl mb-2">Innovation</h3>
+            <p class="text-slate-600 dark:text-slate-300">Mechanized cultivation, better storage, and modern agronomy keep us ahead of the seasons.</p>
+          </div>
+          <div class="bg-white dark:bg-slate-800 rounded-[1.75rem] p-6 card-hover fade-up">
+            <div class="w-12 h-12 rounded-2xl bg-softgreen flex items-center justify-center text-2xl mb-4">⏰</div>
+            <h3 class="font-semibold text-xl mb-2">Reliability</h3>
+            <p class="text-slate-600 dark:text-slate-300">Agreed quantities, agreed dates. Buyers plan around our deliveries with confidence.</p>
+          </div>
+          <div class="bg-white dark:bg-slate-800 rounded-[1.75rem] p-6 card-hover fade-up">
+            <div class="w-12 h-12 rounded-2xl bg-softgreen flex items-center justify-center text-2xl mb-4">🏘️</div>
+            <h3 class="font-semibold text-xl mb-2">Community</h3>
+            <p class="text-slate-600 dark:text-slate-300">We employ and train local workers and share agronomy knowledge with smallholder farmers.</p>
+          </div>
+          <div class="bg-white dark:bg-slate-800 rounded-[1.75rem] p-6 card-hover fade-up">
+            <div class="w-12 h-12 rounded-2xl bg-softgreen flex items-center justify-center text-2xl mb-4">⚙️</div>
+            <h3 class="font-semibold text-xl mb-2">Modern Operations</h3>
+            <p class="text-slate-600 dark:text-slate-300">Tractors, efficient irrigation, quality control, and coordinated logistics across the country.</p>
+          </div>
+          <div class="bg-white dark:bg-slate-800 rounded-[1.75rem] p-6 card-hover fade-up">
+            <div class="w-12 h-12 rounded-2xl bg-softgreen flex items-center justify-center text-2xl mb-4">✅</div>
+            <h3 class="font-semibold text-xl mb-2">Trusted Supply</h3>
+            <p class="text-slate-600 dark:text-slate-300">Consistent harvests, dependable packaging, and nationwide delivery support, season after season.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-20 bg-white dark:bg-slate-950">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="fade-up rounded-[2rem] bg-deepgreen text-white p-10 md:p-14">
+          <h2 class="text-3xl md:text-4xl font-semibold section-title">Work with us</h2>
+          <p class="mt-4 text-white/85 max-w-2xl text-lg leading-8">Whether you need a steady wholesale supply, seasonal produce, or a long-term agricultural partner, we would love to hear from you. Call 0542801117, WhatsApp us, or send an inquiry today.</p>
+          <div class="mt-6 flex flex-col sm:flex-row gap-3">
+            <a href="contact.html" class="px-6 py-3 rounded-xl bg-white text-deepgreen font-semibold text-center">Get In Touch</a>
+            <a href="crops.html" class="px-6 py-3 rounded-xl border border-white/30 hover:bg-white/10 transition text-center">See Our Crops</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-slate-950 text-white py-14 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-4 gap-8">
+      <div>
+        <a href="index.html" class="flex items-center gap-3 mb-4">
+          <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-midgreen to-white text-deepgreen flex items-center justify-center font-bold">D</div>
+          <div>
+            <p class="font-semibold">DIME's Farming</p>
+            <p class="text-xs text-white/60">Quality. Sustainability. Excellence.</p>
+          </div>
+        </a>
+        <p class="text-sm text-white/70">Premium agricultural enterprise delivering fresh produce nationwide from Abuakwa, Ashanti Region.</p>
+      </div>
+      <div>
+        <h3 class="font-semibold mb-4">Quick Links</h3>
+        <div class="grid gap-2 text-sm text-white/70">
+          <a href="about.html" class="hover:text-white transition">About</a>
+          <a href="crops.html" class="hover:text-white transition">Crops</a>
+          <a href="process.html" class="hover:text-white transition">Process</a>
+          <a href="blog.html" class="hover:text-white transition">Insights</a>
+        </div>
+      </div>
+      <div>
+        <h3 class="font-semibold mb-4">Contact</h3>
+        <p class="text-sm text-white/70">0542801117</p>
+        <p class="text-sm text-white/70">agyeiopokudavid2020@gmail.com</p>
+        <p class="text-sm text-white/70">Abuakwa, Atwima Nwabiagya District, Ashanti Region, Ghana</p>
+      </div>
+      <div>
+        <h3 class="font-semibold mb-4">Delivery & Trust</h3>
+        <p class="text-sm text-white/70">Bulk orders, wholesale distribution, timely delivery, and long-term partnerships.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="floating">
+    <a href="tel:0542801117" class="pulse w-14 h-14 rounded-full bg-white text-deepgreen shadow-2xl flex items-center justify-center">📞</a>
+    <a href="mailto:agyeiopokudavid2020@gmail.com" class="w-14 h-14 rounded-full bg-green-600 text-white shadow-2xl flex items-center justify-center">✉️</a>
+    <a href="https://wa.me/233542801117" target="_blank" rel="noopener" class="w-14 h-14 rounded-full bg-green-500 text-white shadow-2xl flex items-center justify-center">💬</a>
+  </div>
+</body>
+</html>
